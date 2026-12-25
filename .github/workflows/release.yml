@@ -53,7 +53,7 @@ jobs:
           mv module.tmp module.json
 
       - name: Build zip
-        run: zip -r wall-profile.zip module.json LICENSE README.md CHANGELOG.md lang scripts
+        run: node tools/release.mjs wall-profile.zip
 
       - name: Release notes from the changelog
         run: |
