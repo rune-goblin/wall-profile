@@ -19,7 +19,10 @@ const switchModules = async (page, { ids, active }) => {
 
 let switchedOff = [];
 test.beforeAll(async ({ gmPage }) => { switchedOff = await switchModules(gmPage, { ids: NEIGHBOURS, active: false }); });
-test.afterAll(async ({ gmPage }) => { await switchModules(gmPage, { ids: switchedOff, active: true }); });
+test.afterAll(async ({ gmPage }) => {
+  await switchModules(gmPage, { ids: switchedOff, active: true });
+  await ready(gmPage);
+});
 
 test.beforeEach(async ({ gmPage }) => {
   await ready(gmPage);
