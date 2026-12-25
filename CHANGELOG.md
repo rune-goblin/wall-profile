@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- **The Heights section folds from its title**, and so do Foundry's own sections in the wall and light windows, whichever modules are on.
 - **The wall window edits the wall live.** A height moves its label, sight and light as you type, and saves once you leave the box. Update Wall keeps the changes. The close button and Escape put back what the window opened with. The wall stays on the canvas, so its points can be dragged while the window is open, and a dragged point stays where you left it.
 - **Live Wall Points and Apply Wall Changes Immediately are gone from the settings.** Both are always on.
 - **Advanced Lighting is always on.** Walls stop every light and sound at its own elevation and Range top. The tick is gone from the light and sound windows, and Advanced Lighting Everywhere is gone from the settings. A world that had the setting off loses one behaviour: its lights no longer follow the eye of the token you control. The GM sees one notice about it. Give those lights a Range top if walls now cut them short.
