@@ -5,9 +5,11 @@
   "scripts": {
     "test": "vitest run",
     "bench": "node test/unit/bench.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "node checks/build.mjs --if-stale && playwright test",
+    "checks": "node checks/build.mjs"
   },
   "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5",
     "@playwright/test": "^1.66.1",
     "acorn": "^8.19.2",
     "clipper-lib": "^6.4.2",
